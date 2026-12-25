@@ -1,0 +1,25 @@
+{
+  "arch": "arm64",
+  "asset": "lanleecher_1.4.2_arm64.deb",
+  "fmt": "deb",
+  "fragment": {
+    "stanza": "Package: lanleecher\nArchitecture: arm64\nVersion: 1.4.2\nPriority: optional\nSection: net\nMaintainer: lan-dot-party\nInstalled-Size: 16784\nDepends: ca-certificates\nFilename: pool/lanleecher/lanleecher_1.4.2_arm64.deb\nSize: 7261474\nMD5sum: a24f42c509f93988c5b4c5c7487e986d\nSHA1: e3050a37a2da8bf881127d7621d7877f33dab8df\nSHA256: d40f39f5709dab8a1a268ff173881cafcb49c58008f6c419cc1006852688b776\nSHA512: ed071d2bd807e2d1b3ed8cb9529208aa63d1c54cac10f65c2fb3787255215d945cb3bc70d98cb3471c5c3c86fa59628180770649be5e45ff00cf6d0c1df7b66c\nHomepage: https://github.com/lan-dot-party/LANLeecher\nDescription: Traffic rankings per client for LAN parties.\n LANLeecher counts download and upload per MAC address via SNMP from the\n switches and serves rankings through a web UI, a beamer view and a REST API."
+  },
+  "pkgname": "lanleecher",
+  "pool_paths": [
+    "deb/pool/lanleecher/lanleecher_1.4.2_arm64.deb"
+  ],
+  "sha256": "d40f39f5709dab8a1a268ff173881cafcb49c58008f6c419cc1006852688b776",
+  "size": 7261474,
+  "tag": "v1.4.2",
+  "targets": [
+    "bookworm",
+    "trixie",
+    "noble",
+    "resolute",
+    "stable"
+  ],
+  "tool": "lanleecher",
+  "upstream_sha256": "d40f39f5709dab8a1a268ff173881cafcb49c58008f6c419cc1006852688b776",
+  "version": "1.4.2"
+}

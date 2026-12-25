@@ -1,0 +1,20 @@
+{
+  "arch": "aarch64",
+  "asset": "lanleecher-agent_1.4.2_arm64.apk",
+  "fmt": "apk",
+  "fragment": {
+    "filename": "lanleecher-agent-1.4.2.apk",
+    "stanza": "C:Q1XcyOJHSMyun78SB0mUY+Sh0MjXM=\nP:lanleecher-agent\nV:1.4.2\nA:aarch64\nS:2861373\nI:6694823\nT:Host agent for LANLeecher.\nU:https://github.com/lan-dot-party/LANLeecher\nL:MIT\nm:lan-dot-party"
+  },
+  "pkgname": "lanleecher-agent",
+  "pool_paths": [
+    "alpine/main/aarch64/lanleecher-agent-1.4.2.apk"
+  ],
+  "sha256": "f32b5447f05c4680a454342b2275fb5a7ad2d651c75752fa82d206138a25729a",
+  "size": 2861373,
+  "tag": "v1.4.2",
+  "targets": [],
+  "tool": "lanleecher-agent",
+  "upstream_sha256": "f32b5447f05c4680a454342b2275fb5a7ad2d651c75752fa82d206138a25729a",
+  "version": "1.4.2"
+}

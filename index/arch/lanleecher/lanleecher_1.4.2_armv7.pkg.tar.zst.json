@@ -1,0 +1,23 @@
+{
+  "arch": "armv7h",
+  "asset": "lanleecher_1.4.2_armv7.pkg.tar.zst",
+  "fmt": "arch",
+  "fragment": {
+    "desc": "%FILENAME%\nlanleecher_1.4.2_armv7.pkg.tar.zst\n\n%NAME%\nlanleecher\n\n%BASE%\nlanleecher\n\n%VERSION%\n1.4.2-1\n\n%DESC%\nTraffic rankings per client for LAN parties. LANLeecher counts download and upload per MAC address via SNMP from the switches and serves rankings through a web UI, a beamer view and a REST API.\n\n%CSIZE%\n7442462\n\n%ISIZE%\n17580522\n\n%MD5SUM%\n5a4e3eee51354278f373c352c05fdc36\n\n%SHA256SUM%\n63f59dd0a9725e01ffc9f86b6f1c7a218a0031d63610ab51c30e567fcedfa96a\n\n%PGPSIG%\niQIzBAABCAAdFiEEvE9/LFqnEo4b+hBc9H8/gamISgUFAmsudrQACgkQ9H8/gamISgXkFw//TKAkx6daIS3VvQd+NZlXke0M2NILbkIwbygZYv1xag3DLNVZH54JLoyxvQ4DYqP6gVcYtlDUMBpUa+InA7RQ60m3EIDREM+1+kcdxDyif4taWU7vugYKgUjKeQS3c4Bzs2H11cPDjEUMGxCBtk+xruiqYChD4XGqtunzTKiyT9VmD8aXNve6PFuupNxV6dK+s0dkIyJ6ThZFiM+aKdxnSUsj1s3J6DBfaDQ/TX437ASGFx7WRUr6Q08P4wkMzxA84ENjVlBQvPCnF5sbWkAwjhv5k71RdjYrvvPfChh7t/AWMcUktmTB2OTFDHbZtHfjZ2VeA1CTsdODRr+ZPJevc8/y9FR3Dggr8iuqfQCveGwUfopq7d8wRqlX9yKzIzum0JTy7HWBCcx/wED6ko1pmBSrqjg2LZfTDKCTmrBEHTbwi4cDbC61foG9Mju5pJV0VGc0aBlDq0ypNaBMN8fPH00uWvVe9MjwievMPI8xEyGGCZGV0He0yziZcwbr7WP9qFzYLfwgzIxmVKdxHVZKc+2CmzArcabPUj0DrBwPzf/rsZ7qyD9xZdjjKCjAQqwObfeIP5rYeUzityLpXLGxh4pom66CGcaTn1Av9Ajrrh68TqFFHYxfObkGxd4hjq/eNovsrtdYnTM0L+HdqZ1+zi+QZY1p79AdtFKuRtrqrks=\n\n%URL%\nhttps://github.com/lan-dot-party/LANLeecher\n\n%LICENSE%\nMIT\n\n%ARCH%\narmv7h\n\n%BUILDDATE%\n1798206793\n\n%PACKAGER%\nlan-dot-party\n\n%DEPENDS%\nca-certificates\n\n%BACKUP%\netc/lanleecher/config.yaml\n\n",
+    "files": "%FILES%\netc/\netc/lanleecher/\netc/lanleecher/config.yaml\nusr/\nusr/bin/\nusr/bin/lanleecher\nusr/lib/\nusr/lib/systemd/\nusr/lib/systemd/system/\nusr/lib/systemd/system/lanleecher.service\nusr/lib/sysusers.d/\nusr/lib/sysusers.d/lanleecher.conf\nusr/share/\nusr/share/doc/\nusr/share/doc/lanleecher/\nusr/share/doc/lanleecher/README.md\nusr/share/doc/lanleecher/config.example.yaml\nusr/share/licenses/\nusr/share/licenses/lanleecher/\nusr/share/licenses/lanleecher/LICENSE\n",
+    "name": "lanleecher",
+    "pkgver": "1.4.2-1"
+  },
+  "pkgname": "lanleecher",
+  "pool_paths": [
+    "arch/armv7h/lanleecher_1.4.2_armv7.pkg.tar.zst",
+    "arch/armv7h/lanleecher_1.4.2_armv7.pkg.tar.zst.sig"
+  ],
+  "sha256": "63f59dd0a9725e01ffc9f86b6f1c7a218a0031d63610ab51c30e567fcedfa96a",
+  "size": 7442462,
+  "tag": "v1.4.2",
+  "targets": [],
+  "tool": "lanleecher",
+  "upstream_sha256": "63f59dd0a9725e01ffc9f86b6f1c7a218a0031d63610ab51c30e567fcedfa96a",
+  "version": "1.4.2-1"
+}

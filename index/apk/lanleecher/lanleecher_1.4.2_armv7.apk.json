@@ -1,0 +1,20 @@
+{
+  "arch": "armv7",
+  "asset": "lanleecher_1.4.2_armv7.apk",
+  "fmt": "apk",
+  "fragment": {
+    "filename": "lanleecher-1.4.2.apk",
+    "stanza": "C:Q10uVRV7KHAsbuFisJJGjOjBK32rQ=\nP:lanleecher\nV:1.4.2\nA:armv7\nS:7765379\nI:17580522\nT:Traffic rankings per client for LAN parties.\nU:https://github.com/lan-dot-party/LANLeecher\nL:MIT\nm:lan-dot-party"
+  },
+  "pkgname": "lanleecher",
+  "pool_paths": [
+    "alpine/main/armv7/lanleecher-1.4.2.apk"
+  ],
+  "sha256": "d13b98d7787cfaf983a89cbbf21355400eac6b27242eab95b638748051667b5c",
+  "size": 7765379,
+  "tag": "v1.4.2",
+  "targets": [],
+  "tool": "lanleecher",
+  "upstream_sha256": "d13b98d7787cfaf983a89cbbf21355400eac6b27242eab95b638748051667b5c",
+  "version": "1.4.2"
+}

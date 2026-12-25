@@ -1,0 +1,23 @@
+{
+  "arch": "armv7h",
+  "asset": "lanleecher-agent_1.4.2_armv7.pkg.tar.zst",
+  "fmt": "arch",
+  "fragment": {
+    "desc": "%FILENAME%\nlanleecher-agent_1.4.2_armv7.pkg.tar.zst\n\n%NAME%\nlanleecher-agent\n\n%BASE%\nlanleecher-agent\n\n%VERSION%\n1.4.2-1\n\n%DESC%\nHost agent for LANLeecher. Reports the traffic per MAC address of a Linux host and of the guests of a Proxmox VE node, so that LANLeecher can split switch ports with several MAC addresses (hypervisors) between them.\n\n%CSIZE%\n2934319\n\n%ISIZE%\n7088039\n\n%MD5SUM%\n0b5f54611ce886b89847ccf50fb956d2\n\n%SHA256SUM%\nadc11833a3c225f746a30ead332e7d4fd597a3fdfe776850199aa9e733145170\n\n%PGPSIG%\niQIzBAABCAAdFiEEvE9/LFqnEo4b+hBc9H8/gamISgUFAmsudrMACgkQ9H8/gamISgWMBhAAsmGz76qIvgNnsNHy2clDZM1aLwlh3MsA12nn3wn8AbCzVSBuqaIVdTeHBogtqFvTw7/U85yxrH/QW456slQbG7osFvCrTUtqFQ2gNOwGZIqAEbDoOu4wlS/Fh1wUbgmu00nOiXA2B+AZuFsIPg6GAJ30Zjex4+g7YnimBrrhAxr8IQqI08xA3CJk+4tCZ/2DbQodZsn9+RwVndgp1z1RGddEanuZYGD3/ttt0zvF74Ibz75oIzrmSwvjcHqEKJxaodvDUl3AH/CLhHBsvWMiCt3tYorPOX16uHgkmFHZ18siX4G9xMW+G639Tdc243LCaAXrWy4j7ILlCNqvPdiMydQ5WlQsBc3Z+CIyQM9vDJ65N5RCjheLEC1CZd5JXXZo2GBE0q8U8t1KJOrVYcmhJ+gq/bOsWWW9YD4+uDgniALU3qM2cssZk5ZHcIgUT+JyX/p4OudYtesVcKMrPd0DI8RGpbJl+SdpBtJf8SOxtxkllHx343oUhKD85TT5rY0+YGbiu3ZArrn74ckdxOyHBNY93IDGmNPFDmJnUOtNe5flWUvwjITByV7vsTQPk2LC1yDDDGq2eWRrltIKuCNtlpXp68DBLMNAAE4jAcu/vJGsHmVmDTPP/omMRr1PKRovYsLI7TYJHhzDrs5b2iEejhgGooD4JYaMM47LxBI/1Ds=\n\n%URL%\nhttps://github.com/lan-dot-party/LANLeecher\n\n%LICENSE%\nMIT\n\n%ARCH%\narmv7h\n\n%BUILDDATE%\n1798206793\n\n%PACKAGER%\nlan-dot-party\n\n%DEPENDS%\nca-certificates\n\n%BACKUP%\netc/lanleecher/agent.conf\n\n",
+    "files": "%FILES%\netc/\netc/lanleecher/\netc/lanleecher/agent.conf\nusr/\nusr/bin/\nusr/bin/lanleecher-agent\nusr/lib/\nusr/lib/systemd/\nusr/lib/systemd/system/\nusr/lib/systemd/system/lanleecher-agent.service\nusr/lib/sysusers.d/\nusr/lib/sysusers.d/lanleecher-agent.conf\nusr/share/\nusr/share/doc/\nusr/share/doc/lanleecher-agent/\nusr/share/doc/lanleecher-agent/agent.md\nusr/share/licenses/\nusr/share/licenses/lanleecher-agent/\nusr/share/licenses/lanleecher-agent/LICENSE\n",
+    "name": "lanleecher-agent",
+    "pkgver": "1.4.2-1"
+  },
+  "pkgname": "lanleecher-agent",
+  "pool_paths": [
+    "arch/armv7h/lanleecher-agent_1.4.2_armv7.pkg.tar.zst",
+    "arch/armv7h/lanleecher-agent_1.4.2_armv7.pkg.tar.zst.sig"
+  ],
+  "sha256": "adc11833a3c225f746a30ead332e7d4fd597a3fdfe776850199aa9e733145170",
+  "size": 2934319,
+  "tag": "v1.4.2",
+  "targets": [],
+  "tool": "lanleecher-agent",
+  "upstream_sha256": "adc11833a3c225f746a30ead332e7d4fd597a3fdfe776850199aa9e733145170",
+  "version": "1.4.2-1"
+}

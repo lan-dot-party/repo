@@ -1,0 +1,25 @@
+{
+  "arch": "armhf",
+  "asset": "lanleecher-agent_1.4.2_armv7.deb",
+  "fmt": "deb",
+  "fragment": {
+    "stanza": "Package: lanleecher-agent\nArchitecture: armhf\nVersion: 1.4.2\nPriority: optional\nSection: net\nMaintainer: lan-dot-party\nInstalled-Size: 6921\nDepends: ca-certificates\nFilename: pool/lanleecher-agent/lanleecher-agent_1.4.2_armv7.deb\nSize: 2954160\nMD5sum: cde0304a9aeb102ecf81aef35a3aaa05\nSHA1: fb80ae98021f24e3dc3fc770895a7a9f9b5e81c8\nSHA256: ccca8e3d203da4a435b39cb16e2cdb7691915be3a7508429056c403d60dda8f8\nSHA512: dbf48a1e54e975e89bdc6f8fe34a471b50648f493f741134eba40388844e126decb502f62151544c553543281472702d28ef8bda5d3823068115eeaad3ec70f7\nHomepage: https://github.com/lan-dot-party/LANLeecher\nDescription: Host agent for LANLeecher.\n Reports the traffic per MAC address of a Linux host and of the guests of a\n Proxmox VE node, so that LANLeecher can split switch ports with several\n MAC addresses (hypervisors) between them."
+  },
+  "pkgname": "lanleecher-agent",
+  "pool_paths": [
+    "deb/pool/lanleecher-agent/lanleecher-agent_1.4.2_armv7.deb"
+  ],
+  "sha256": "ccca8e3d203da4a435b39cb16e2cdb7691915be3a7508429056c403d60dda8f8",
+  "size": 2954160,
+  "tag": "v1.4.2",
+  "targets": [
+    "bookworm",
+    "trixie",
+    "noble",
+    "resolute",
+    "stable"
+  ],
+  "tool": "lanleecher-agent",
+  "upstream_sha256": "ccca8e3d203da4a435b39cb16e2cdb7691915be3a7508429056c403d60dda8f8",
+  "version": "1.4.2"
+}
