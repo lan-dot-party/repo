@@ -1,0 +1,25 @@
+{
+  "arch": "arm64",
+  "asset": "ers-proxy_1.3.0_arm64.deb",
+  "fmt": "deb",
+  "fragment": {
+    "stanza": "Package: ers-proxy\nArchitecture: arm64\nVersion: 1.3.0\nPriority: optional\nSection: net\nMaintainer: LAN.party <gamie@lan.party>\nInstalled-Size: 17748\nDepends: ca-certificates\nFilename: pool/ers-proxy/ers-proxy_1.3.0_arm64.deb\nSize: 7239406\nMD5sum: e8bbcde35b8df83c889d810d28c8958c\nSHA1: 7c21fea632cd34124000b0f4819fa68845e30488\nSHA256: d3d4b479358bcefd99061e04bf258d21f23d1f2923d2b85b581dd26ac6ee0c94\nSHA512: 5422e7eaf8c0680fbc6e08f3266cf89ee7b3f8967694ce81d76fcef92f3f650fb7ad57d96e6d35fbcafd51fd7e59cf224a00ac8998d478c487c25681f71701ff\nHomepage: https://github.com/lan-dot-party/ERS-Proxy\nDescription: Portal for the web interfaces of network devices.\n ERS-Proxy makes the Enterprise Device Manager (EDM) of Avaya/Extreme ERS\n switches work in modern browsers and opens all devices of a site in tabs\n of one web UI, with browser isolation and certificate pinning."
+  },
+  "pkgname": "ers-proxy",
+  "pool_paths": [
+    "deb/pool/ers-proxy/ers-proxy_1.3.0_arm64.deb"
+  ],
+  "sha256": "d3d4b479358bcefd99061e04bf258d21f23d1f2923d2b85b581dd26ac6ee0c94",
+  "size": 7239406,
+  "tag": "v1.3.0",
+  "targets": [
+    "bookworm",
+    "trixie",
+    "noble",
+    "resolute",
+    "stable"
+  ],
+  "tool": "ers-proxy",
+  "upstream_sha256": "d3d4b479358bcefd99061e04bf258d21f23d1f2923d2b85b581dd26ac6ee0c94",
+  "version": "1.3.0"
+}

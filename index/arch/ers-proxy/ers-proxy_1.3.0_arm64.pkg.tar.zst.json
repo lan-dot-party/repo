@@ -1,0 +1,23 @@
+{
+  "arch": "aarch64",
+  "asset": "ers-proxy_1.3.0_arm64.pkg.tar.zst",
+  "fmt": "arch",
+  "fragment": {
+    "desc": "%FILENAME%\ners-proxy_1.3.0_arm64.pkg.tar.zst\n\n%NAME%\ners-proxy\n\n%BASE%\ners-proxy\n\n%VERSION%\n1.3.0-1\n\n%DESC%\nPortal for the web interfaces of network devices. ERS-Proxy makes the Enterprise Device Manager (EDM) of Avaya/Extreme ERS switches work in modern browsers and opens all devices of a site in tabs of one web UI, with browser isolation and certificate pinning.\n\n%CSIZE%\n7181686\n\n%ISIZE%\n18174032\n\n%MD5SUM%\n714a0d3d5d45c725d5401025fef66eb4\n\n%SHA256SUM%\na176e4e4d5105bdecd46a25c4e7dccad9882b12156d73f87a7e1cef8738144c3\n\n%PGPSIG%\niQIzBAABCAAdFiEEvE9/LFqnEo4b+hBc9H8/gamISgUFAmsviBwACgkQ9H8/gamISgWbkA//WqzPnG5x/GsoyXnVZ77sRXMyUF+H2et+wywwS72CxqPunV19MQ5Irfh76i26zoHWR5fjcXqpvtYJz1o9aoYu8Z+V8vwwNNXcNUsqLhuQT7YcVmuHx/iLGBIUH5mCGSFWzDvmMGximSy0z6DactjoNyPTTL+ywb6ezikRhEF4NzKkAzyqoUaFyHK64o+VhKQ7+AgK9i4TRf29NZW+PQfj4v4GYYFwbCOqGZcv8DLR23np2PJtwv5BKu8RO6yZ743jSGP2uJQRaHfJOeb5eBl8vm7qxaWIOmxLAEhZwP01GvzVMFNHdSx3FgvU9ZhvtKX7V5wyQ54LQG6awUhA8gU6AcGiJ1ujS6qIe5XTMF3LqMjlnjCV5sVXp0CJjpPI8HVb7T2YJkpQVdRqri5EYvYQTGMNhNjEkG4yrEoylME6MLQjOvGqARmyYH47UuHFJ4hlR8oJ4lLP94BpKLpVlW040zgBg6cUARAzCrOYqj2LUtMNzMsDF55xuOT0/DRgYh+TT0RETkcLL7OSJS4S6mJWftIRLSWf8K4LEadNrw56nGnIIBYkXX3dT+TzUp9sXi3DSXHE+rYB2HaeMHs/Z9pJ1ZMXF1TkBU3N53NyrRbSgKAMFfoh9HKxjPK6NTmXDJxScVbee/6CFFPjy9+HZqkrCZM9mVEPajKVpJlo2GgTixM=\n\n%URL%\nhttps://github.com/lan-dot-party/ERS-Proxy\n\n%LICENSE%\nMIT\n\n%ARCH%\naarch64\n\n%BUILDDATE%\n1798206784\n\n%PACKAGER%\nlan-dot-party\n\n%DEPENDS%\nca-certificates\n\n%BACKUP%\netc/ers-proxy/config.yaml\n\n",
+    "files": "%FILES%\netc/\netc/ers-proxy/\netc/ers-proxy/config.yaml\nusr/\nusr/bin/\nusr/bin/ers-proxy\nusr/lib/\nusr/lib/systemd/\nusr/lib/systemd/system/\nusr/lib/systemd/system/ers-proxy.service\nusr/lib/sysusers.d/\nusr/lib/sysusers.d/ers-proxy.conf\nusr/share/\nusr/share/doc/\nusr/share/doc/ers-proxy/\nusr/share/doc/ers-proxy/README.md\nusr/share/doc/ers-proxy/config.example.yaml\nusr/share/doc/ers-proxy/reverse-proxy.md\nusr/share/licenses/\nusr/share/licenses/ers-proxy/\nusr/share/licenses/ers-proxy/LICENSE\n",
+    "name": "ers-proxy",
+    "pkgver": "1.3.0-1"
+  },
+  "pkgname": "ers-proxy",
+  "pool_paths": [
+    "arch/aarch64/ers-proxy_1.3.0_arm64.pkg.tar.zst",
+    "arch/aarch64/ers-proxy_1.3.0_arm64.pkg.tar.zst.sig"
+  ],
+  "sha256": "a176e4e4d5105bdecd46a25c4e7dccad9882b12156d73f87a7e1cef8738144c3",
+  "size": 7181686,
+  "tag": "v1.3.0",
+  "targets": [],
+  "tool": "ers-proxy",
+  "upstream_sha256": "a176e4e4d5105bdecd46a25c4e7dccad9882b12156d73f87a7e1cef8738144c3",
+  "version": "1.3.0-1"
+}

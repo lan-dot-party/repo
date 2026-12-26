@@ -1,0 +1,20 @@
+{
+  "arch": "aarch64",
+  "asset": "ers-proxy_1.3.0_arm64.apk",
+  "fmt": "apk",
+  "fragment": {
+    "filename": "ers-proxy-1.3.0.apk",
+    "stanza": "C:Q119j7g2HGoUWOZy/TfmcVnFRA6oA=\nP:ers-proxy\nV:1.3.0\nA:aarch64\nS:7524690\nI:18174032\nT:Portal for the web interfaces of network devices.\nU:https://github.com/lan-dot-party/ERS-Proxy\nL:MIT\nm:LAN.party <gamie@lan.party>"
+  },
+  "pkgname": "ers-proxy",
+  "pool_paths": [
+    "alpine/main/aarch64/ers-proxy-1.3.0.apk"
+  ],
+  "sha256": "4b61110cdd44204ef928311b417a0d53ae7acd7ac731aaae1c33a99dfb0308ce",
+  "size": 7524690,
+  "tag": "v1.3.0",
+  "targets": [],
+  "tool": "ers-proxy",
+  "upstream_sha256": "4b61110cdd44204ef928311b417a0d53ae7acd7ac731aaae1c33a99dfb0308ce",
+  "version": "1.3.0"
+}
