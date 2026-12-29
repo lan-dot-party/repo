@@ -1,0 +1,21 @@
+{
+  "arch": "amd64",
+  "asset": "lanpilot_1.3.1-1.ubuntu26.04_amd64.deb",
+  "fmt": "deb",
+  "fragment": {
+    "stanza": "Package: lanpilot\nArchitecture: amd64\nVersion: 1.3.1-1~ubuntu26.04\nPriority: optional\nSection: net\nMaintainer: LAN.party <gamie@lan.party>\nInstalled-Size: 113053\nDepends: python3 (>= 3.14), python3 (<< 3.15), systemd, util-linux\nFilename: pool/lanpilot/lanpilot_1.3.1-1.ubuntu26.04_amd64.deb\nSize: 39899702\nMD5sum: 36f113b38e3f581448232a7f9b6b4959\nSHA1: bca64a94baad71ad9e606909b28bdf161885682d\nSHA256: 4c75f9eb096bccecfabf589f6b5d4a4bfb087fa44f6dff119dc7ea6dd7af0c89\nSHA512: ad8e2d570d8d29c2e55fd947463b6cf7f29858b5f711d44af93ee0c41eb18204ea31730bbe329dec0678d478701ec0872a0462b8e6b4ac7398b0f933ec4710a3\nHomepage: https://github.com/lan-dot-party/LANPilot\nDescription: Web interface for monitoring and remote-controlling game servers\n LANPilot shows every game server of a LAN party on one dashboard and lets\n operators change the map, restart a match and manage players. It talks to the\n servers through their own remote protocols and needs no agent on the game hosts."
+  },
+  "pkgname": "lanpilot",
+  "pool_paths": [
+    "deb/pool/lanpilot/lanpilot_1.3.1-1.ubuntu26.04_amd64.deb"
+  ],
+  "sha256": "4c75f9eb096bccecfabf589f6b5d4a4bfb087fa44f6dff119dc7ea6dd7af0c89",
+  "size": 39899702,
+  "tag": "1.3.1",
+  "targets": [
+    "resolute"
+  ],
+  "tool": "lanpilot",
+  "upstream_sha256": "4c75f9eb096bccecfabf589f6b5d4a4bfb087fa44f6dff119dc7ea6dd7af0c89",
+  "version": "1.3.1-1~ubuntu26.04"
+}
